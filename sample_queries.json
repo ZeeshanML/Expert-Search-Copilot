@@ -1,0 +1,32 @@
+[
+  {
+    "conversation_id": "c1",
+    "query": "Find regulatory affairs experts with pharmaceutical experience in Saudi Arabia"
+  },
+  {
+    "conversation_id": "c2",
+    "query": "I need a privacy or GDPR compliance expert in the UK fintech space"
+  },
+  {
+    "conversation_id": "c3",
+    "query": "Who can help with AML and KYC compliance in banking in Saudi Arabia?"
+  },
+  {
+    "conversation_id": "c4",
+    "query": "Find an ML engineer who has built vector search APIs in Python"
+  },
+  {
+    "conversation_id": "c5",
+    "query": "Supply chain leadership in the Middle East for healthcare logistics"
+  },
+  {
+    "conversation_id": "c6",
+    "query": "Show me ESG reporting specialists in Europe"
+  },
+  {
+    "conversation_id": "c7",
+    "query": "Follow-up: only in Riyadh"
+  }
+]
+
+

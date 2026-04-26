@@ -1,0 +1,30 @@
+[project]
+name = "expert-search-copilot"
+version = "0.1.0"
+description = "Expert search copilot API — semantic + metadata hybrid search over expert profiles"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.7.0",
+    "sentence-transformers>=3.3.0",
+    "chromadb>=0.6.0",
+    "sqlalchemy[asyncio]>=2.0.0",
+    "aiosqlite>=0.20.0",
+    "langchain==1.2.15",
+    "langchain-groq==1.1.2",
+    "langsmith==0.7.36",
+    "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
