@@ -22,9 +22,6 @@ async def search(request: Request, body: SearchRequest, db: AsyncSession = Depen
     conversation_id = body.conversation_id
     rewritten_query = None
 
-    if conversation_id:
-        await append_message(db, conversation_id, "user", original_query)
-
     effective_query = original_query
     if conversation_id:
         rewritten = await build_context_and_rewrite(db, conversation_id, original_query)
@@ -32,6 +29,8 @@ async def search(request: Request, body: SearchRequest, db: AsyncSession = Depen
             rewritten_query = rewritten
             effective_query = rewritten
             logger.info("[conv:%s] Effective query: %r", conversation_id, effective_query)
+
+        await append_message(db, conversation_id, "user", original_query)
 
     try:
         results = await search_service.search(effective_query, model, chroma_client)
